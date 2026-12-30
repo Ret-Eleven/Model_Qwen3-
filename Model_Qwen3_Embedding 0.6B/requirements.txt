@@ -1,0 +1,5 @@
+ollama
+numpy
+fastapi
+uvicorn
+pydantic
